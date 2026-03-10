@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_composite_data_m2m_datasource">
+    <sys_ux_composite_data_m2m_datasource action="INSERT_OR_UPDATE">
+        <dataset display_value="Custom Portal Catalog Item page - Related Items dataset">c3054ced8d1332109f2d6be46a311b92</dataset>
+        <datasource display_value="Custom Portal Catalog Item page - Related Items Datasource">c3054ceda313321010ae44991a369090</datasource>
+        <sys_class_name>sys_ux_composite_data_m2m_datasource</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-25 22:38:13</sys_created_on>
+        <sys_id>c7054ced7a133210456d2d2c7d36358f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Event Registration" source="x_1488662_event_re">8db55ef1832112101b9471a6feaad38b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Event Registration">8db55ef1832112101b9471a6feaad38b</sys_scope>
+        <sys_update_name>sys_ux_composite_data_m2m_datasource_c7054ced7a133210456d2d2c7d36358f</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-25 22:38:13</sys_updated_on>
+    </sys_ux_composite_data_m2m_datasource>
+</record_update>

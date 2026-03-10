@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_predicate_m2m_action_assignment">
+    <sys_ux_predicate_m2m_action_assignment action="INSERT_OR_UPDATE">
+        <declarative_action_assignment display_value="approve">4b054ced2413321037a9773448a529ba</declarative_action_assignment>
+        <predicate display_value="My tasks requested item">c7054ced0a1332103cd9a5a04a6e0587</predicate>
+        <sys_class_name>sys_ux_predicate_m2m_action_assignment</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-25 22:38:12</sys_created_on>
+        <sys_id>fa054ced1d1332106567f1be896f0f7b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Event Registration" source="x_1488662_event_re">8db55ef1832112101b9471a6feaad38b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Event Registration">8db55ef1832112101b9471a6feaad38b</sys_scope>
+        <sys_update_name>sys_ux_predicate_m2m_action_assignment_fa054ced1d1332106567f1be896f0f7b</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-25 22:38:12</sys_updated_on>
+    </sys_ux_predicate_m2m_action_assignment>
+</record_update>
